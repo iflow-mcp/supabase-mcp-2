@@ -1,7 +1,10 @@
 {
-  "name": "supabase-server",
+  "name": "@iflow-mcp/supabase-mcp",
   "version": "0.1.0",
   "type": "module",
+  "bin": {
+    "supabase-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "start": "node build/index.js"
